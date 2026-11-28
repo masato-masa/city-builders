@@ -208,9 +208,7 @@ export function Home({
               <span className="home-progress-num home-progress-win">{progress.wins}</span>勝
               <span className="home-progress-num home-progress-lose">{progress.losses}</span>敗
             </span>
-          ) : (
-            <span className="home-progress-empty">はじめての挑戦</span>
-          )}
+          ) : null}
           <span className="home-progress-more" aria-hidden="true">›</span>
         </motion.button>
 
