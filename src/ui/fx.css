@@ -315,7 +315,7 @@
 }
 
 .home-mode-desc {
-  font-size: 11.5px;
+  font-size: 12px;
   font-weight: 700;
   color: #ffffff;
   /* 青・赤の面（#2382fe / #d92a47）の上では白だけだと 3.3〜4.2:1 なので、細い縁取りで底上げする。 */
@@ -344,7 +344,7 @@
   border: 1.5px solid #1c1f24;
   background: linear-gradient(to bottom, #ff6274, #e0233e);
   box-shadow: 0 2px 0 rgb(0 0 0 / 0.4);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 900;
   color: #fff;
   -webkit-text-stroke: 2px #5a0016;
